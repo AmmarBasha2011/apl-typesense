@@ -1,0 +1,20 @@
+{
+  "name": "typesense",
+  "package": "typesense",
+  "version": "1.0.0",
+  "title": "مكتبة typesense — بحث تايبسينس للغة APL",
+  "description": "بحث تايبسينس. كلمات عربية للغة APL تلف حزمة typesense.",
+  "entry": "typesense_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typesense"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typesense"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typesense"
+}
